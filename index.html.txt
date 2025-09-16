@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Laz pra Lana 🐱💖</title>
+  <style>
+    body {
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      background: linear-gradient(135deg, #fff5f7, #f0f8ff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 320px;
+      padding: 25px;
+      text-align: center;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 12px;
+    }
+    h1 {
+      color: #ff66a3;
+    }
+    button {
+      margin-top: 12px;
+      padding: 8px 16px;
+      border: none;
+      background: #ffb6c1;
+      color: #444;
+      font-size: 1.1em;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #ff99b3;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Oi, Lana! 💕</h1>
+    <img id="cat" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="gatinho fofo">
+    <p id="msg">Adoro seus olhinhos lindos, Zoiudinha!</p>
+    <button onclick="nextPage()">Próximo 💫</button>
+  </div>
+
+  <script>
+    const pages = [
+      {text: "Adoro seus olhinhos lindos, Zoiudinha!", gif: "https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif"},
+      {text: "Eu gosto do seu jeito bobão 😄", gif: "https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif"},
+      {text: "Eu acho você fofa 💕", gif: "https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif"},
+      {text: "Valeu por ser uma amiga tão legal!", gif: "https://media.giphy.com/media/l1J9EdzfOSgfyueLm/giphy.gif"},
+      {text: "Laz pra Lana 💖", gif: "https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif"}
+    ];
+    let i = 0;
+    function nextPage(){
+      i = (i + 1) % pages.length;
+      document.getElementById('msg').textContent = pages[i].text;
+      document.getElementById('cat').src = pages[i].gif;
+    }
+  </script>
+</body>
+</html>
